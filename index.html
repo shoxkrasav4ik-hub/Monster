@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monster Energy – Unleash the Beast</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/morris.js/0.5.0/morris.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<link href="./style.css" rel="stylesheet"><link href="./responsive.css" rel="stylesheet">
+</head><body>
+<div id="loader"><div class="claw-big" id="loaderClaw"></div><p>LOADING THE BEAST</p></div>
+<nav id="nav" class="navbar navbar-expand-lg fixed-top"><div class="container">
+ <a class="navbar-brand logo" href="#home"><span class="claw-sm"></span>MONSTER<small>ENERGY</small></a>
+ <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu"><span class="burger"></span></button>
+ <div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav ms-auto align-items-lg-center">
+  <li><a class="nav-link" href="#home">Home</a></li><li><a class="nav-link" href="#drinks">Our Drinks</a></li>
+  <li><a class="nav-link" href="#flavors">Flavors</a></li><li><a class="nav-link" href="#story">Our Story</a></li>
+  <li><a class="nav-link" href="#stats">Statistics</a></li><li><a class="nav-link" href="#partners">Partnerships</a></li>
+  <li><a class="nav-link" href="#contact">Contact</a></li>
+  <li><button id="cartBtn" class="btn-cart" aria-label="Open cart">CART <b id="cartCount">0</b></button></li></ul></div></div></nav>
+
+<header id="home" class="hero"><canvas id="fx"></canvas><div class="smoke s1"></div><div class="smoke s2"></div>
+ <div class="hero-can" data-parallax="0.15" id="heroCan"></div>
+ <div class="container hero-in"><div class="claw-huge" id="heroClaw"></div>
+  <h1><span>UNLEASH</span><span>THE BEAST</span></h1>
+  <p class="lead">Since 2002. Zero compromise.</p>
+  <a href="#drinks" class="btn-m">EXPLORE OUR DRINKS</a> <a href="#story" class="btn-m ghost">OUR STORY</a></div></header>
+
+<section id="drinks" class="sec"><div class="container">
+ <h2 class="big reveal">OUR DRINKS</h2><p class="sub reveal">31 flavors across 12 lines. Nutrition values are per can and approximate – always check the can.</p>
+ <div id="filters" class="filters reveal"></div><div class="row g-4" id="grid"></div></div></section>
+
+<section id="flavors" class="sec dark2"><div class="container">
+ <h2 class="big reveal">FEATURED FLAVORS</h2><div class="owl-carousel" id="owlFeat"></div>
+ <h2 class="big reveal mt-5">SPECIAL EDITIONS</h2><div class="owl-carousel" id="owlSpecial"></div></div></section>
+
+<section id="story" class="sec"><div class="container">
+ <h2 class="big reveal">OUR STORY</h2><div class="timeline" id="timeline"></div></div></section>
+
+<section id="stats" class="sec dark2"><div class="container">
+ <h2 class="big reveal">BY THE NUMBERS</h2>
+ <p class="sub reveal">Net sales of Monster Beverage Corporation (USD billions, rounded, from annual reports – verify against filings). Can volume is not shown: no reliable yearly figure is published.</p>
+ <div class="row text-center g-4 mb-4"><div class="col-6 col-md-3"><div class="stat"><b data-count="7.49" data-dec="2" data-pre="$" data-suf="B">0</b><span>2024 net sales</span></div></div>
+ <div class="col-6 col-md-3"><div class="stat"><b data-count="2002">0</b><span>Launch year</span></div></div>
+ <div class="col-6 col-md-3"><div class="stat"><b data-count="2012">0</b><span>Renamed Monster Beverage</span></div></div>
+ <div class="col-6 col-md-3"><div class="stat"><b data-count="2015">0</b><span>Coca-Cola deal</span></div></div></div>
+ <div class="row g-4"><div class="col-lg-7"><div class="panel"><h5>Annual net sales ($B)</h5><div id="chLine" class="chart"></div></div></div>
+ <div class="col-lg-5"><div class="panel"><h5>Year-over-year growth (%)</h5><div id="chBar" class="chart"></div></div></div></div></div></section>
+
+<section id="partners" class="sec"><div class="container">
+ <h2 class="big reveal">PARTNERSHIPS</h2><p class="sub reveal">Only documented relationships are listed; details vary by year and region.</p>
+ <div class="row g-4" id="partnerGrid"></div></div></section>
+
+<section id="sports" class="sec dark2"><div class="container"><h2 class="big reveal">EXTREME SPORTS</h2></div>
+ <div class="owl-carousel" id="owlSports"></div></section>
+
+<footer id="contact"><div class="container"><div class="row g-4">
+ <div class="col-lg-4"><div class="logo"><span class="claw-sm"></span>MONSTER<small>ENERGY</small></div>
+  <p class="mt-3">Demo fan project. Monster Energy and the claw mark are trademarks of Monster Energy Company; not affiliated.</p></div>
+ <div class="col-6 col-lg-2"><h6>Explore</h6><a href="#drinks">Our Drinks</a><a href="#story">Our Story</a><a href="#stats">Statistics</a><a href="#partners">Partnerships</a></div>
+ <div class="col-6 col-lg-3"><h6>Follow</h6><a href="https://www.facebook.com/monsterenergy" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/monsterenergy" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/monsterenergy" target="_blank" rel="noopener">YouTube</a><a href="https://x.com/MonsterEnergy" target="_blank" rel="noopener">X</a></div>
+ <div class="col-lg-3"><h6>Company</h6><p>Monster Beverage Corporation<br>Corona, California, USA</p><a href="#" data-bs-toggle="modal" data-bs-target="#legal" data-t="Privacy Policy">Privacy Policy</a><a href="#" data-bs-toggle="modal" data-bs-target="#legal" data-t="Terms and Conditions">Terms and Conditions</a></div></div>
+ <p class="copy">© 2026 Monster Energy demo project. Drink responsibly: not recommended for children or those sensitive to caffeine.</p></div></footer>
+
+<aside id="cart"><div class="cart-h"><h4>YOUR CART</h4><button id="cartClose" class="x" aria-label="Close">×</button></div>
+ <div id="cartItems"></div><div class="cart-f"><div class="d-flex justify-content-between"><span>Total</span><b id="cartTotal">$0.00</b></div><button class="btn-m w-100 mt-3" id="checkout">CHECKOUT</button></div></aside><div id="shade"></div>
+
+<div class="modal fade" id="pm" tabindex="-1"><div class="modal-dialog modal-xl modal-dialog-centered"><div class="modal-content" id="pmBody"></div></div></div>
+<div class="modal fade" id="legal" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content p-4"><h4 id="legalT"></h4>
+ <p>This is a demonstration site with no real accounts or payments. Cart data stays in your browser's localStorage and is never sent anywhere.</p><button class="btn-m" data-bs-dismiss="modal">CLOSE</button></div></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/raphael/2.1.0/raphael-min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/morris.js/0.5.0/morris.min.js"></script>
+<script src="./products.js"></script><script src="./main.js"></script><script src="./animations.js"></script><script src="./statistics.js"></script>
+</body></html>
